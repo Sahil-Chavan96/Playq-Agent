@@ -1,0 +1,6 @@
+{
+  "name": "Playwright Code Generator from Requirements",
+  "description": "An agentic utility that parses test cases and requirements from Text, Excel, DOCX, or PPTX files and generates a fully runnable Playwright TypeScript repository mapped to modular Page Objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

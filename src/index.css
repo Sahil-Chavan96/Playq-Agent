@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-dark: #090a0c;
+  --color-panel-dark: #0d0f12;
+  --color-bar-dark: #111418;
+  --color-card-dark: #161a1f;
+}
+
